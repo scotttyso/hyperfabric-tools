@@ -1,0 +1,26 @@
+{
+    "vrfs": [
+        {
+            "id": "d9153a6a-646d-4a15-82c7-f8549e89436d",
+            "name": "Vrf12000000",
+            "description": "blahblah",
+            "labels": [
+                "example"
+            ],
+            "enabled": true,
+            "fabricId": "9ceef8b6-4763-4ff6-89e3-f6ad0c07fb27",
+            "interfaces": [
+                {
+                    "name": "example",
+                    "type": "VLAN_INTERFACE",
+                    "vni": 12001002,
+                    "ipv4Addresses": [
+                        "198.18.1.1/24"
+                    ]
+                }
+            ],
+            "isDefault": true,
+            "vni": 12000000
+        }
+    ]
+}

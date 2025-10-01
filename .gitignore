@@ -1,0 +1,18 @@
+# Directories to Ignore
+**/tfe_modules/*
+
+# Local .terraform directories
+**/.terraform/*
+**/.secret
+**/terraform.tfvars
+**/.terraform.lock.hcl
+**/__init__.py
+
+# Local Python Directories
+**/Testing*/*
+**/QA/*
+QA
+**/Logs/*
+**/PROD/*
+**/__pycache__/
+**/.DS_Store/*

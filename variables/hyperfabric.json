@@ -1,0 +1,387 @@
+{
+    "$id": "https://github.com/scotttyso/hyperfabric-tools/variables/hyperfabric.json",
+    "$schema": "http://json-schema.org/draft/2020-12/schema#",
+    "$ref": "#/components/schemas/easy_hyperfabric",
+    "components": {
+        "schemas": {
+            "fabrics": {
+                "description": "A Fabric is a collection of nodes, connections that represents the interconnections between the nodes, the configuration of the ports of the nodes and the logical constructs deployed across the fabric such as VRFs, logical networks named VNIs and other services.",
+                "hyperfabric_uri": "fabric",
+                "title": "Hyperfabric - Fabric",
+                "type": "object",
+                "unevaluatedProperties": false,
+                "allOf": [
+                    {},
+                    {
+                        "description": "A Fabric is a collection of nodes, connections that represents the interconnections between the nodes, the configuration of the ports of the nodes and the logical constructs deployed across the fabric such as VRFs, logical networks named VNIs and other services.",
+                        "required": [],
+                        "title": "Hyperfabric - Fabric",
+                        "type": "object",
+                        "properties": {
+                            "address": {
+                                "$ref": "#/components/schemas/fabrics.address"
+                            },
+                            "annotations": {
+                                "description": "A list of name-value annotations to store user-defined data including complex data such as JSON associated with the VRF.\n\nRequired Attributes:\n  * `name`\n  * `value`\n\nOptional Attributes:\n  * `data_type`",
+                                "hyperfabric_api": "annotations",
+                                "items": {
+                                    "$ref": "#/components/schemas/fabrics.annotations"
+                                },
+                                "title": "Annotations",
+                                "type": "array"
+                            },
+                            "anycast_gateway_mac_address": {
+                                "default": "ae-00-00-00-33-fb",
+                                "description": "The MAC address of the anycast gateway for the fabric.",
+                                "hyperfabric_api": "AnycastGatewayMacAddress",
+                                "maxLength": 17,
+                                "minLength": 17,
+                                "pattern": "^[a-f0-9]{2}(-[a-f0-9]{2}){5}$",
+                                "title": "Anycast gateway MAC address",
+                                "type": "string"
+                            },
+                            "description": {
+                                "default": "",
+                                "description": "The description is a user-defined field to store notes about the fabric.",
+                                "hyperfabric_api": "description",
+                                "maxLength": 1024,
+                                "minLength": 1,
+                                "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                                "title": "description",
+                                "type": "string"
+                            },
+                            "labels": {
+                                "description": "A list of user-defined labels that can be used for grouping and filtering fabrics.",
+                                "hyperfabric_api": "labels",
+                                "items": {
+                                    "default": "",
+                                    "description": "Label to assign to the fabric.",
+                                    "hyperfabric_api": "label",
+                                    "maxLength": 1024,
+                                    "minLength": 1,
+                                    "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                                    "title": "label",
+                                    "type": "string"
+                                },
+                                "title": "organizations_to_share_with",
+                                "type": "array"
+                            },
+                            "port_channels": {
+                                "description": "A port channel is a virtual interface that combines multiple physical interfaces into a single logical interface to provide increased bandwidth and redundancy.\n\nRequired Attributes:\n  * `port_channel_id`\n  * `ports`\n  * `switches`\n\nOptional Attributes:\n  * `admin_state`\n  * `description`\n  * `labels`",
+                                "hyperfabric_uri": "fabrics/{fabricId}/port_channels",
+                                "items": {
+                                    "$ref": "#/components/schemas/fabrics.port_channels"
+                                },
+                                "title": "Port-Channels",
+                                "type": "array"
+                            },
+                            "topology": {
+                                "default": "MESH",
+                                "description": "Default `MESH`.  FabricTopology defines an enumeration of types of fabric topologies.\n  * `MESH` - Each node is connected to every other node in the fabric, providing high redundancy and fault tolerance.\n  * `SPINE_LEAF` - A two-tier architecture where leaf switches connect to spine switches, optimizing east-west traffic.",
+                                "hyperfabric_api": "topology",
+                                "enum": [
+                                    "MESH",
+                                    "SPINE_LEAF"
+                                ],
+                                "title": "Topology",
+                                "type": "string"
+                            },
+                            "vrfs": {
+                                "description": "A VRF is a virtual-routing-and-forwarding instance that represents a routing table deployed across nodes in the fabric to implement VRF-lite and the ability to have multiple routing tables on a single device. A VRF can be associated to multiple VNIs configured with an Anycast Gateway SVI.\n\nRequired Attributes:\n  * `name`\n\nOptional Attributes:\n  * `asn`\n  * `description`\n  * `enabled`\n  * `interfaces`\n  * `labels`\n  * `vni`",
+                                "hyperfabric_uri": "fabrics/{fabricId}/vrfs",
+                                "items": {
+                                    "$ref": "#/components/schemas/fabrics.vrfs"
+                                },
+                                "title": "vrf - Virtual routing-and-forwarding instance",
+                                "type": "array"
+                            }
+                        }
+                    }
+                ]
+            },
+            "fabrics.address": {
+                "description": "Address where the Fabric is located.\n\nOptional Attributes:\n  * `address`\n  * `city`\n  * `country`\n  * `location`",
+                "required": [
+                ],
+                "title": "Fabric Address",
+                "type": "object",
+                "properties": {
+                    "address": {
+                        "default": "",
+                        "description": "The physical street address where the fabric is located (E.g. 320 My Street).",
+                        "hyperfabric_api": "address",
+                        "maxLength": 1024,
+                        "minLength": 0,
+                        "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                        "title": "Address",
+                        "type": "string"
+                    },
+                    "city": {
+                        "default": "",
+                        "description": "The physical city where the fabric is located (E.g. San Jose).",
+                        "hyperfabric_api": "city",
+                        "maxLength": 1024,
+                        "minLength": 0,
+                        "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                        "title": "City",
+                        "type": "string"
+                    },
+                    "country": {
+                        "default": "",
+                        "description": "The physical country where the fabric is located (E.g. US).",
+                        "hyperfabric_api": "country",
+                        "maxLength": 1024,
+                        "minLength": 0,
+                        "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                        "title": "Country",
+                        "type": "string"
+                    },
+                    "location": {
+                        "default": "",
+                        "description": "The location is a user-defined field to store information about the location of the fabric (E.g. SJC01).",
+                        "hyperfabric_api": "location",
+                        "maxLength": 1024,
+                        "minLength": 0,
+                        "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                        "title": "Location",
+                        "type": "string"
+                    }
+                }
+            },
+            "fabrics.annotations": {
+                "description": "A list of name-value annotations to store user-defined data including complex data such as JSON associated with the VRF.\n\nRequired Attributes:\n  * `name`\n  * `value`\n\nOptional Attributes:\n  * `data_type`",
+                "required": [
+                    "name",
+                    "value"
+                ],
+                "title": "Annotations",
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "default": "",
+                        "description": "The user-defined name used to uniquely identify the annotation.",
+                        "hyperfabric_api": "name",
+                        "maxLength": 1024,
+                        "minLength": 0,
+                        "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                        "title": "Name",
+                        "type": "string"
+                    },
+                    "value": {
+                        "default": "",
+                        "description": "The value of the annotation expressed as a string.",
+                        "hyperfabric_api": "value",
+                        "maxLength": 1024,
+                        "minLength": 0,
+                        "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                        "title": "Value",
+                        "type": "string"
+                    },
+                    "data_type": {
+                        "default": "STRING",
+                        "description": "The data type of the annotation value.",
+                        "hyperfabric_api": "dataType",
+                        "enum": [
+                            "INT32",
+                            "INT64",
+                            "STRING",
+                            "UINT32",
+                            "UINT64"
+                        ],
+                        "title": "Data Type",
+                        "type": "string"
+                    }
+                }
+            },
+            "fabrics.port_channels": {
+                "description": "List of target path entries of storage arrays that are used to configure zones on the switch.",
+                "hyperfabric_uri": "fabric/FcZonePolicies",
+                "title": "fc_zone - FC Zone - Intersight Uri: fabric/FcZonePolicies",
+                "type": "object",
+                "unevaluatedProperties": false,
+                "allOf": [
+                    {},
+                    {
+                        "type": "object",
+                        "description": "",
+                        "required": [
+                            "targets"
+                        ],
+                        "title": "fc_zone",
+                        "properties": {
+                            "fc_target_zoning_type": {
+                                "type": "string",
+                                "default": "SIMT",
+                                "description": "Default is `SIMT`.  Type of FC zoning. Allowed values are SIST, SIMT and None.\n  * `SIST` - `a.k.a - Single Initiator Single Target` The system automatically creates one zone for each vHBA and storage port pair. Each zone has two members.\n  * `SIMT` - `a.k.a - Single Initiator Multiple Target` The system automatically creates one zone for each vHBA. Configure this type of zoning if the number of zones created is likely to exceed the maximum supported number of zones.\n  * `None` - FC zoning is not configured.",
+                                "hyperfabric_api": "FcTargetZoningType",
+                                "enum": [
+                                    "SIST",
+                                    "SIMT",
+                                    "None"
+                                ],
+                                "title": "fc_target_zoning_type"
+                            }
+                        }
+                    }
+                ]
+            },
+            "fabrics.vrfs": {
+                "description": "A VRF is a virtual-routing-and-forwarding instance that represents a routing table deployed across nodes in the fabric to implement VRF-lite and the ability to have multiple routing tables on a single device. A VRF can be associated to multiple VNIs configured with an Anycast Gateway SVI.\n\nRequired Attributes:\n  * `name`\n\nOptional Attributes:\n  * `asn`\n  * `description`\n  * `enabled`\n  * `interfaces`\n  * `labels`\n  * `vni`",
+                "hyperfabric_uri": "fabrics/{kwargs.fabrics[kwargs.fabric].moid}/vrfs",
+                "title": "Fabric VRFs",
+                "type": "object",
+                "unevaluatedProperties": false,
+                "allOf": [
+                    {},
+                    {
+                        "description": "",
+                        "required": [
+                            "name"
+                        ],
+                        "title": "Fabric VRFs",
+                        "type": "object",
+                        "properties": {
+                            "interfaces": {
+                                "description": "A list of interfaces that are associated with the VRF.\n\nRequired Attributes:\n  * `name`\n\nOptional Attributes:\n  * `ipv4_addresses`\n  * `ipv6_addresses`\n  * `node_id`\n  * `type`\n  * `vlan_id`\n  * `vni`",
+                                "hyperfabric_api": "interfaces",
+                                "items": {
+                                    "$ref": "#/components/schemas/fabrics.vrfs.interfaces"
+                                },
+                                "title": "Interfaces",
+                                "type": "array"
+                            },
+                            "labels": {
+                                "description": "A list of user-defined labels that can be used for grouping and filtering VRFs.",
+                                "hyperfabric_api": "labels",
+                                "items": {
+                                    "default": "",
+                                    "description": "Label to assign to the VRF.",
+                                    "hyperfabric_api": "label",
+                                    "maxLength": 1024,
+                                    "minLength": 1,
+                                    "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                                    "title": "label",
+                                    "type": "string"
+                                },
+                                "title": "organizations_to_share_with",
+                                "type": "array"
+                            },
+                            "name": {
+                                "default": "Vrf-Default",
+                                "description": "The user-defined name of the VRF. The VRF name has to be unique, and is case-insensitive. The name should start with Vrf, VRF, VRf or VrF, followed by an optional - separator and end with an alpha-numeric string of 1 to 16 character.",
+                                "hyperfabric_api": "name",
+                                "maxLength": 16,
+                                "minLength": 4,
+                                "pattern": "^V[rR][fF][a-zA-Z0-9\\-]?[a-zA-Z0-9]$",
+                                "title": "Name",
+                                "type": "string"
+                            },
+                            "notes": {
+                                "default": "",
+                                "description": "Notes/description is a user-defined field to store notes about the VRF.",
+                                "hyperfabric_api": "description",
+                                "maxLength": 1024,
+                                "minLength": 1,
+                                "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                                "title": "Notes",
+                                "type": "string"
+                            },
+                            "vni": {
+                                "default": "Vrf-Default",
+                                "description": "The VXLAN Network Identifier (VNI) used for the VRF.  Must be an integer between 4097 - 6000000. The VNI has to be unique across the fabric.",
+                                "hyperfabric_api": "vni",
+                                "maximum": 6000000,
+                                "minimum": 4097,
+                                "title": "VNI",
+                                "type": "integer"
+                            }
+                        }
+                    }
+                ]
+            },
+            "fabrics.vrfs.interfaces": {
+                "description": "A list of interfaces that are associated with the VRF.\n\nRequired Attributes:\n  * `name`\n\nOptional Attributes:\n  * `ipv4_addresses`\n  * `ipv6_addresses`\n  * `node_id`\n  * `type`\n  * `vlan_id`\n  * `vni`",
+                "hyperfabric_uri": "fabrics/{kwargs.fabrics[kwargs.fabric].moid}/vrfs",
+                "title": "Fabric VRF Interfacess",
+                "type": "object",
+                "unevaluatedProperties": false,
+                "allOf": [
+                    {},
+                    {
+                        "description": "",
+                        "required": [
+                            "name"
+                        ],
+                        "title": "Fabric VRF Interfaces",
+                        "type": "object",
+                        "properties": {
+                            "interfaces": {
+                                "description": "A list of interfaces that are associated with the VRF.\n\nRequired Attributes:\n  * `name`\n\nOptional Attributes:\n  * `ipv4_addresses`\n  * `ipv6_addresses`\n  * `node_id`\n  * `type`\n  * `vlan_id`\n  * `vni`",
+                                "hyperfabric_api": "interfaces",
+                                "items": {
+                                    "$ref": "#/components/schemas/fabrics.vrfs.interfaces"
+                                },
+                                "title": "Interfaces",
+                                "type": "array"
+                            },
+                            "labels": {
+                                "description": "A list of user-defined labels that can be used for grouping and filtering VRFs.",
+                                "hyperfabric_api": "labels",
+                                "items": {
+                                    "default": "",
+                                    "description": "Label to assign to the VRF.",
+                                    "hyperfabric_api": "label",
+                                    "maxLength": 1024,
+                                    "minLength": 1,
+                                    "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                                    "title": "label",
+                                    "type": "string"
+                                },
+                                "title": "organizations_to_share_with",
+                                "type": "array"
+                            },
+                            "name": {
+                                "default": "Vrf-Default",
+                                "description": "The user-defined name of the VRF. The VRF name has to be unique, and is case-insensitive. The name should start with Vrf, VRF, VRf or VrF, followed by an optional - separator and end with an alpha-numeric string of 1 to 16 character.",
+                                "hyperfabric_api": "name",
+                                "maxLength": 16,
+                                "minLength": 4,
+                                "pattern": "^V[rR][fF][a-zA-Z0-9\\-]?[a-zA-Z0-9]$",
+                                "title": "Name",
+                                "type": "string"
+                            },
+                            "notes": {
+                                "default": "",
+                                "description": "Notes/description is a user-defined field to store notes about the VRF.",
+                                "hyperfabric_api": "description",
+                                "maxLength": 1024,
+                                "minLength": 1,
+                                "pattern": "^$|^[a-zA-Z0-9]+[\\x00-\\xFF]*$",
+                                "title": "Notes",
+                                "type": "string"
+                            },
+                            "vni": {
+                                "default": "Vrf-Default",
+                                "description": "The VXLAN Network Identifier (VNI) used for the VRF.  Must be an integer between 4097 - 6000000. The VNI has to be unique across the fabric.",
+                                "hyperfabric_api": "vni",
+                                "maximum": 6000000,
+                                "minimum": 4097,
+                                "title": "VNI",
+                                "type": "integer"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "contact": {
+        "email": "tyscott@cisco.com"
+    },
+    "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT"
+    },
+    "title": "Easy Hyperfabric - JSON Schema",
+    "version": "4.2.11-20250410042505149"
+}

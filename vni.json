@@ -1,0 +1,20 @@
+{
+    "vnis": [
+        {
+            "id": "d8d784ef-38f2-4ea3-8a34-6cae099030de",
+            "name": "example",
+            "enabled": true,
+            "fabricId": "9ceef8b6-4763-4ff6-89e3-f6ad0c07fb27",
+            "vni": 12001002,
+            "svis": [
+                {
+                    "ipv4Addresses": [
+                        "198.18.1.1/24"
+                    ],
+                    "enabled": true
+                }
+            ],
+            "vrfId": "d9153a6a-646d-4a15-82c7-f8549e89436d"
+        }
+    ]
+}

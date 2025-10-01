@@ -1,0 +1,875 @@
+{
+    "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+    "ports": [
+        {
+            "id": "d067016c-9d42-497c-9d59-69937305fcd5",
+            "name": "Ethernet1_1_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 1,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "4c938adc-6268-498e-b519-d5c672e5cce4",
+            "name": "Ethernet1_1_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 1,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "e6e08797-8381-4a13-8295-3e352efdff15",
+            "name": "Ethernet1_2_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 2,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "6928021a-1694-4b40-a9f6-b3b20d7b3abb",
+            "name": "Ethernet1_2_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 2,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "7120d27e-0179-4545-a786-d9d5c3067252",
+            "name": "Ethernet1_3_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 3,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "e5fd532d-14ec-4b82-a4b2-eeffc503cf65",
+            "name": "Ethernet1_3_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 3,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "fe94d01b-0284-4f06-9fdb-54bb6a904a08",
+            "name": "Ethernet1_4_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 4,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "ce99fe7f-f96e-4f97-a977-6a374b8c275e",
+            "name": "Ethernet1_4_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 4,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "1c24d65f-3d40-43af-a391-1e85e1c518a3",
+            "name": "Ethernet1_5_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 5,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "ab192365-0b30-4556-9dfe-9c94e6e7fde0",
+            "name": "Ethernet1_5_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 5,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "2a4ba166-0d45-4487-b3be-612e8828ef49",
+            "name": "Ethernet1_6_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 6,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "e683ff60-256d-4297-83c1-7bde5394fa2e",
+            "name": "Ethernet1_6_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 6,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "b94403cb-e770-460d-be29-523e805cb60d",
+            "name": "Ethernet1_7_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 7,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "fb435236-7899-4203-bb5d-c554fb89c68c",
+            "name": "Ethernet1_7_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 7,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "f3dbd0fe-0bc7-40b6-b8ba-11558d187fab",
+            "name": "Ethernet1_8_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 8,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "04143a11-4d27-41f3-a2ec-e9c3664b44c7",
+            "name": "Ethernet1_8_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 8,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "1ea7bc93-5d5b-4769-893e-fc898685b441",
+            "name": "Ethernet1_9_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 9,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "0f3c1b00-afad-4e32-8902-5433641464f0",
+            "name": "Ethernet1_9_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 9,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "89b25d9d-2d58-4d21-b4c6-815a4358bf12",
+            "name": "Ethernet1_10_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 10,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "20692472-4eb9-4b62-b0a9-a81c938fa730",
+            "name": "Ethernet1_10_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 10,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "24658448-b264-45a9-9682-f9aca7649f5d",
+            "name": "Ethernet1_11_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 11,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "5757c9b1-56cd-4f9b-9c0c-7f5a841b848d",
+            "name": "Ethernet1_11_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 11,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "34c17ff0-e149-460e-8ebe-1ee613fc53db",
+            "name": "Ethernet1_12_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 12,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "60110993-6bb4-4288-bba0-5351e0464d4d",
+            "name": "Ethernet1_12_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 12,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "78a04d73-3e2e-44ad-ae02-733b5e4b66d3",
+            "name": "Ethernet1_13_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 13,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "5dc3b254-7ccf-49f2-a913-ab5b5aefba14",
+            "name": "Ethernet1_13_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 13,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "125247ce-4199-444f-bf91-eda6315105e1",
+            "name": "Ethernet1_14_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 14,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "7caca36a-fd72-4fbf-bc90-d33b4365423b",
+            "name": "Ethernet1_14_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 14,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "200G"
+        },
+        {
+            "id": "76289914-9f27-41db-a6d4-fca05064dc4f",
+            "name": "Ethernet1_15_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 15,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "314c23d2-e918-42be-afec-8ce877582c61",
+            "name": "Ethernet1_15_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 15,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "0dbdf51f-fe7c-43cb-acfd-56fd046702bc",
+            "name": "Ethernet1_15_3",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 15,
+            "breakout": true,
+            "breakoutIndex": 3,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "c6d796c1-6c74-4339-b18a-c9697baf5839",
+            "name": "Ethernet1_15_4",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 15,
+            "breakout": true,
+            "breakoutIndex": 4,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "ebdd3f14-5f82-4e43-aec7-ed47bf3af688",
+            "name": "Ethernet1_16_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 16,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "46dd5b1a-51ae-48a5-aa32-147082b54da9",
+            "name": "Ethernet1_16_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 16,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "d12de558-ba00-466e-bc31-8112ab950d13",
+            "name": "Ethernet1_16_3",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 16,
+            "breakout": true,
+            "breakoutIndex": 3,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "6237e56e-9d3a-4767-b1e2-150f0111a1ce",
+            "name": "Ethernet1_16_4",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 16,
+            "breakout": true,
+            "breakoutIndex": 4,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "9e7dfd27-0d2f-402b-9d7d-65f86655b334",
+            "name": "Ethernet1_17",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 17,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "9b1d7fe4-d26d-4172-af69-9151d9b0166f",
+            "name": "Ethernet1_18",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 18,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "da408028-b7ed-4e8b-9812-cf1c6a784bb5",
+            "name": "Ethernet1_19",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 19,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "f2ada975-b2d0-46ea-b3ac-b5e409df4321",
+            "name": "Ethernet1_20",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 20,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "42f26b51-d9f0-45ae-8087-600eb31b726f",
+            "name": "Ethernet1_21",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 21,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "3678ef64-3bff-4523-9ec9-268cd5f8b091",
+            "name": "Ethernet1_22",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 22,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "0849d2f8-834b-4ea7-931a-0a9ce54b1330",
+            "name": "Ethernet1_23",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 23,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "abe1e72b-4d2b-4340-aced-66268aec3aa1",
+            "name": "Ethernet1_24",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 24,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "mtu": 9100,
+            "maxSpeed": "400G"
+        },
+        {
+            "id": "464128a6-09e8-4925-90f7-e9f73c76dde8",
+            "name": "Ethernet1_25_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 25,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "5d2c3a04-a69a-49f9-a88f-631e911a58b5",
+            "name": "Ethernet1_25_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 25,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "0e8c0610-6bbd-498e-a003-03f104b980b4",
+            "name": "Ethernet1_25_3",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 25,
+            "breakout": true,
+            "breakoutIndex": 3,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "40910ce4-a579-46c1-a5f8-86f21776ea6f",
+            "name": "Ethernet1_25_4",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 25,
+            "breakout": true,
+            "breakoutIndex": 4,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "5377f0a5-0e63-4480-8a60-39190e2a5dd0",
+            "name": "Ethernet1_26_1",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 26,
+            "breakout": true,
+            "breakoutIndex": 1,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "a1aa56b0-6196-47ab-90dd-bdc690b511e6",
+            "name": "Ethernet1_26_2",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 26,
+            "breakout": true,
+            "breakoutIndex": 2,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "2f8e3419-66e3-4c32-8e9f-3f9a4593e9f0",
+            "name": "Ethernet1_26_3",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 26,
+            "breakout": true,
+            "breakoutIndex": 3,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "5830b82f-1c9d-44cd-b300-07a7ec203da0",
+            "name": "Ethernet1_26_4",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 26,
+            "breakout": true,
+            "breakoutIndex": 4,
+            "linecard": 1,
+            "roles": [
+                "UNUSED_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S (4x100G)",
+            "mtu": 9100,
+            "maxSpeed": "100G"
+        },
+        {
+            "id": "06296866-1207-462b-8f03-fda866edcb91",
+            "name": "Ethernet1_27",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 27,
+            "linecard": 1,
+            "roles": [
+                "FABRIC_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S",
+            "mtu": 9216,
+            "maxSpeed": "400G",
+            "speed": "1x400G"
+        },
+        {
+            "id": "63606444-e7c3-4b78-afe6-ad2e25211ade",
+            "name": "Ethernet1_28",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 28,
+            "linecard": 1,
+            "roles": [
+                "FABRIC_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S",
+            "mtu": 9216,
+            "maxSpeed": "400G",
+            "speed": "1x400G"
+        },
+        {
+            "id": "052f83a3-3af5-499b-ac38-a92e3bbe5a9c",
+            "name": "Ethernet1_29",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 29,
+            "linecard": 1,
+            "roles": [
+                "FABRIC_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S",
+            "mtu": 9216,
+            "maxSpeed": "400G",
+            "speed": "1x400G"
+        },
+        {
+            "id": "d4b6e229-5542-492a-9bb5-dfdd4276609a",
+            "name": "Ethernet1_30",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 30,
+            "linecard": 1,
+            "roles": [
+                "FABRIC_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S",
+            "mtu": 9216,
+            "maxSpeed": "400G",
+            "speed": "1x400G"
+        },
+        {
+            "id": "a9686ca3-ed26-4a48-96b4-32391661058a",
+            "name": "Ethernet1_31",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 31,
+            "linecard": 1,
+            "roles": [
+                "FABRIC_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S",
+            "mtu": 9216,
+            "maxSpeed": "400G",
+            "speed": "1x400G"
+        },
+        {
+            "id": "831a161f-8ab9-4fe2-b4d0-c66b00ffd661",
+            "name": "Ethernet1_32",
+            "nodeId": "85c10678-2eb1-4262-871d-e04f4771bd3c",
+            "enabled": true,
+            "index": 32,
+            "linecard": 1,
+            "roles": [
+                "FABRIC_PORT"
+            ],
+            "pluggable": "QDD-400G-DR4-S",
+            "mtu": 9216,
+            "maxSpeed": "400G",
+            "speed": "1x400G"
+        }
+    ]
+}
